@@ -336,6 +336,95 @@ Transform:
   - {fileID: 150920912}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &675423392
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4843799155357873468}
+    m_Modifications:
+    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.0296
+      objectReference: {fileID: 0}
+    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.0247
+      objectReference: {fileID: 0}
+    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.0929
+      objectReference: {fileID: 0}
+    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8416021631335978076, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_Name
+      value: Sphere
+      objectReference: {fileID: 0}
+    - target: {fileID: 8416021631335978076, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+--- !u!4 &675423393 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+  m_PrefabInstance: {fileID: 675423392}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &675423394 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7594545085595284718, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+  m_PrefabInstance: {fileID: 675423392}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db08d47a09ca12b4481d048c2a8ae5c4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoldableItem
 --- !u!1 &1186174532
 GameObject:
   m_ObjectHideFlags: 0
@@ -494,11 +583,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
---- !u!4 &1880837195 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
-  m_PrefabInstance: {fileID: 5374622219983740963}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &5623880147447537
 Transform:
   m_ObjectHideFlags: 0
@@ -526,6 +610,7 @@ GameObject:
   - component: {fileID: 5063243995805136296}
   - component: {fileID: 3283774992587074207}
   - component: {fileID: 5063243995805136297}
+  - component: {fileID: 5063243995805136298}
   m_Layer: 0
   m_Name: Mesa
   m_TagString: Untagged
@@ -1440,7 +1525,6 @@ Transform:
   - {fileID: 1598774638055550729}
   - {fileID: 5863426233570953276}
   - {fileID: 2057083585494195441}
-  - {fileID: 1880837195}
   - {fileID: 344398325914463627}
   - {fileID: 2056855034296990930}
   - {fileID: 6484337663033355245}
@@ -2958,7 +3042,8 @@ Transform:
   m_LocalPosition: {x: 4.788694, y: 0.090691134, z: 1.5730265}
   m_LocalScale: {x: 9.35129, y: 9.35129, z: 9.35129}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 675423393}
   m_Father: {fileID: 1880661217221781554}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &4858669535006469625
@@ -3029,6 +3114,25 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -3101794883780484172, guid: 5c7f40f2adb33e1469293849e9285541, type: 3}
+--- !u!114 &5063243995805136298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 67988393677056384}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fffbb9678d1be944e94675316d32deed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SearchableDesk
+  prompt: Search
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  emptyMessage: Nothing here.
+  foundMessage: Oh, a paper clip!
+  hiddenItem: {fileID: 0}
 --- !u!23 &5137445105149267522
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -3190,63 +3294,6 @@ MonoBehaviour:
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
   hiddenItem: {fileID: 0}
---- !u!1001 &5374622219983740963
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1880661217221781554}
-    m_Modifications:
-    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 4.8
-      objectReference: {fileID: 0}
-    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.92
-      objectReference: {fileID: 0}
-    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -1.61
-      objectReference: {fileID: 0}
-    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8416021631335978076, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
-      propertyPath: m_Name
-      value: Sphere
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
 --- !u!1 &5391519010951725326
 GameObject:
   m_ObjectHideFlags: 0
@@ -3329,7 +3376,7 @@ MonoBehaviour:
       m_Calls: []
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
-  hiddenItem: {fileID: 7594545085595284718, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+  hiddenItem: {fileID: 675423394}
 --- !u!33 &5486907735989287400
 MeshFilter:
   m_ObjectHideFlags: 0
