@@ -17,6 +17,9 @@ public class LockedDoor : Interactable
     [Tooltip("Fires once, the moment the door is unlocked.")]
     public UnityEvent onUnlocked;
 
+    [Tooltip("Optional. If set, unlocking requires beating this puzzle.")]
+    [SerializeField] LockpickPuzzle puzzle;
+
     bool locked;
 
     void Awake()
@@ -40,6 +43,7 @@ public class LockedDoor : Interactable
     public override string GetPrompt(PlayerInteractor player)
     {
         if (!locked) return prompt;
+        if (puzzle != null && puzzle.IsActive) return null;
         return PlayerHoldsKey(player) ? "Pick lock with " + requiredItemName : "Locked";
     }
 
@@ -52,12 +56,24 @@ public class LockedDoor : Interactable
                 player.ShowMessage(lockedMessage);
                 return;
             }
-            locked = false;
-            player.ShowMessage(unlockMessage);
-            onUnlocked?.Invoke();
-            return;   // needs a second E press to actually open/leave
+
+            if (puzzle != null)
+            {
+                if (!puzzle.IsActive) puzzle.Begin(() => Unlock(player));
+                return;
+            }
+
+            Unlock(player);
+            return;
         }
 
         base.Interact(player);   // door is unlocked: run "On Interact"
+    }
+
+    void Unlock(PlayerInteractor player)
+    {
+        locked = false;
+        player.ShowMessage(unlockMessage);
+        onUnlocked?.Invoke();
     }
 }
