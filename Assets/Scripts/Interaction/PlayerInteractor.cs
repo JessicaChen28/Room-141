@@ -16,6 +16,10 @@ public class PlayerInteractor : MonoBehaviour
     Interactable target;
     string promptText;
     GUIStyle promptStyle;
+    string messageText;
+    float messageUntil;
+    GUIStyle messageStyle;
+
 
     void Awake()
     {
@@ -47,12 +51,31 @@ public class PlayerInteractor : MonoBehaviour
             target.Interact(this);
     }
 
+    public void ShowMessage(string text, float duration = 2.5f)
+    {
+        messageText = text;
+        messageUntil = Time.time + duration;
+    }
+
     void OnGUI()
     {
         // Crosshair
         float cx = Screen.width * 0.5f, cy = Screen.height * 0.5f;
         GUI.color = target != null ? Color.yellow : new Color(1, 1, 1, 0.8f);
         GUI.DrawTexture(new Rect(cx - 2, cy - 2, 4, 4), Texture2D.whiteTexture);
+
+        // Message added in rn
+        if (!string.IsNullOrEmpty(messageText) && Time.time < messageUntil)
+        {
+            if (messageStyle == null)
+                messageStyle = new GUIStyle(GUI.skin.label)
+                { alignment = TextAnchor.MiddleCenter, fontSize = 26, fontStyle = FontStyle.Bold };
+            var r = new Rect(0, cy - 110, Screen.width, 50);
+            GUI.color = Color.black;
+            GUI.Label(new Rect(r.x + 1, r.y + 1, r.width, r.height), messageText, messageStyle);
+            GUI.color = Color.white;
+            GUI.Label(r, messageText, messageStyle);
+        }
 
         if (string.IsNullOrEmpty(promptText)) return;
 

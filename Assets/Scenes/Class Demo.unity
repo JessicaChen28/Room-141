@@ -494,6 +494,137 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+--- !u!1 &1880837194
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1880837195}
+  - component: {fileID: 1880837199}
+  - component: {fileID: 1880837198}
+  - component: {fileID: 1880837197}
+  - component: {fileID: 1880837196}
+  m_Layer: 0
+  m_Name: Sphere
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &1880837195
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1880837194}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 4.8, y: 0.92, z: -1.61}
+  m_LocalScale: {x: 0.3, y: 0.3, z: 0.3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1880661217221781554}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1880837196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1880837194}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db08d47a09ca12b4481d048c2a8ae5c4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoldableItem
+  prompt: Pick up
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  displayName: Paper Clip
+  dropForwardSpeed: 1.5
+--- !u!135 &1880837197
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1880837194}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1880837198
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1880837194}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1880837199
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1880837194}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!4 &5623880147447537
 Transform:
   m_ObjectHideFlags: 0
@@ -927,6 +1058,7 @@ GameObject:
   - component: {fileID: 5447985100351223382}
   - component: {fileID: 3195527350007537296}
   - component: {fileID: 5447985100351223383}
+  - component: {fileID: 5447985100351223384}
   m_Layer: 0
   m_Name: Mesa.007
   m_TagString: Untagged
@@ -1181,6 +1313,7 @@ GameObject:
   - component: {fileID: 8648391357183185755}
   - component: {fileID: 3031734102179114737}
   - component: {fileID: 8648391357183185756}
+  - component: {fileID: 8648391357183185757}
   m_Layer: 0
   m_Name: Mesa.002
   m_TagString: Untagged
@@ -1433,6 +1566,7 @@ Transform:
   - {fileID: 1598774638055550729}
   - {fileID: 5863426233570953276}
   - {fileID: 2057083585494195441}
+  - {fileID: 1880837195}
   - {fileID: 344398325914463627}
   - {fileID: 2056855034296990930}
   - {fileID: 6484337663033355245}
@@ -1465,6 +1599,7 @@ GameObject:
   - component: {fileID: 3377922435913472892}
   - component: {fileID: 8243796663189007144}
   - component: {fileID: 8243796663189007145}
+  - component: {fileID: 8243796663189007146}
   m_Layer: 0
   m_Name: Mesa.008
   m_TagString: Untagged
@@ -1578,6 +1713,7 @@ GameObject:
   - component: {fileID: 140504131046014673}
   - component: {fileID: 3452575516587750527}
   - component: {fileID: 5333685885884880543}
+  - component: {fileID: 5333685885884880544}
   m_Layer: 0
   m_Name: Mesa.006
   m_TagString: Untagged
@@ -2127,6 +2263,7 @@ GameObject:
   - component: {fileID: 3747935851468124647}
   - component: {fileID: 7639981272479026022}
   - component: {fileID: 7639981272479026023}
+  - component: {fileID: 7639981272479026024}
   m_Layer: 0
   m_Name: Mesa.009
   m_TagString: Untagged
@@ -2146,6 +2283,7 @@ GameObject:
   - component: {fileID: 3787949435205096802}
   - component: {fileID: 5137445105149267522}
   - component: {fileID: 5137445105149267523}
+  - component: {fileID: 5137445105149267524}
   m_Layer: 0
   m_Name: Mesa.011
   m_TagString: Untagged
@@ -2426,6 +2564,7 @@ GameObject:
   - component: {fileID: 7835086295890313207}
   - component: {fileID: 8760203240025393518}
   - component: {fileID: 8760203240025393519}
+  - component: {fileID: 8760203240025393520}
   m_Layer: 0
   m_Name: Mesa.001
   m_TagString: Untagged
@@ -3087,6 +3226,25 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 5270951177067461170, guid: 5c7f40f2adb33e1469293849e9285541, type: 3}
+--- !u!114 &5137445105149267524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3263316458758004140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fffbb9678d1be944e94675316d32deed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SearchableDesk
+  prompt: Search
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  emptyMessage: Nothing here.
+  foundMessage: Oh, a paper clip!
+  hiddenItem: {fileID: 0}
 --- !u!4 &5218790242496481251
 Transform:
   m_ObjectHideFlags: 0
@@ -3139,6 +3297,25 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 6422406165922784207, guid: 5c7f40f2adb33e1469293849e9285541, type: 3}
+--- !u!114 &5333685885884880544
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2219292589130402495}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fffbb9678d1be944e94675316d32deed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SearchableDesk
+  prompt: Search
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  emptyMessage: Nothing here.
+  foundMessage: Oh, a paper clip!
+  hiddenItem: {fileID: 0}
 --- !u!1 &5391519010951725326
 GameObject:
   m_ObjectHideFlags: 0
@@ -3203,6 +3380,25 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -5633184962013229289, guid: 5c7f40f2adb33e1469293849e9285541, type: 3}
+--- !u!114 &5447985100351223384
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 735258454174816471}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fffbb9678d1be944e94675316d32deed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SearchableDesk
+  prompt: Search
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  emptyMessage: Nothing here.
+  foundMessage: Oh, a paper clip!
+  hiddenItem: {fileID: 0}
 --- !u!33 &5486907735989287400
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -3491,6 +3687,7 @@ GameObject:
   - component: {fileID: 7176539640304398004}
   - component: {fileID: 231253526626185688}
   - component: {fileID: 7176539640304398005}
+  - component: {fileID: 7176539640304398006}
   m_Layer: 0
   m_Name: Mesa.003
   m_TagString: Untagged
@@ -4178,6 +4375,25 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6672538121800468678, guid: 5c7f40f2adb33e1469293849e9285541, type: 3}
+--- !u!114 &7176539640304398006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6053050787510252082}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fffbb9678d1be944e94675316d32deed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SearchableDesk
+  prompt: Search
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  emptyMessage: Nothing here.
+  foundMessage: Oh, a paper clip!
+  hiddenItem: {fileID: 0}
 --- !u!1 &7194061327403414335
 GameObject:
   m_ObjectHideFlags: 0
@@ -4190,6 +4406,7 @@ GameObject:
   - component: {fileID: 1736179734193743288}
   - component: {fileID: 8466241135332705180}
   - component: {fileID: 8466241135332705181}
+  - component: {fileID: 8466241135332705182}
   m_Layer: 0
   m_Name: Mesa.010
   m_TagString: Untagged
@@ -4235,6 +4452,7 @@ GameObject:
   - component: {fileID: 7978130091578852280}
   - component: {fileID: 2786758342737970410}
   - component: {fileID: 7978130091578852281}
+  - component: {fileID: 7978130091578852282}
   m_Layer: 0
   m_Name: Cubo.009
   m_TagString: Untagged
@@ -4360,6 +4578,7 @@ GameObject:
   - component: {fileID: 3547850148234318055}
   - component: {fileID: 5998200803256656632}
   - component: {fileID: 7347828710289143526}
+  - component: {fileID: 7347828710289143527}
   m_Layer: 0
   m_Name: Mesa.005
   m_TagString: Untagged
@@ -4389,6 +4608,25 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -563444555164324153, guid: 5c7f40f2adb33e1469293849e9285541, type: 3}
+--- !u!114 &7347828710289143527
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7347828710289143525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fffbb9678d1be944e94675316d32deed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SearchableDesk
+  prompt: Search
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  emptyMessage: Nothing here.
+  foundMessage: Oh, a paper clip!
+  hiddenItem: {fileID: 0}
 --- !u!33 &7415901286059513699
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -4746,6 +4984,25 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6069817500266721128, guid: 5c7f40f2adb33e1469293849e9285541, type: 3}
+--- !u!114 &7639981272479026024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3238084444841710345}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fffbb9678d1be944e94675316d32deed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SearchableDesk
+  prompt: Search
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  emptyMessage: Nothing here.
+  foundMessage: Oh, a paper clip!
+  hiddenItem: {fileID: 0}
 --- !u!23 &7712099118530963476
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -5075,6 +5332,29 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7414023034635206165, guid: 5c7f40f2adb33e1469293849e9285541, type: 3}
+--- !u!114 &7978130091578852282
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7215939194533479383}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca2cff9746b0d594f9ccd2c555cd3055, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LockedDoor
+  prompt: Open door
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  requiredItemName: Paper Clip
+  lockedMessage: It's locked. I need something to pick it with.
+  unlockMessage: Click! The door is unlocked.
+  startLocked: 1
+  onUnlocked:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!4 &8004915714967871690
 Transform:
   m_ObjectHideFlags: 0
@@ -5289,6 +5569,7 @@ GameObject:
   - component: {fileID: 6900795154695544713}
   - component: {fileID: 9125420726743642217}
   - component: {fileID: 9125420726743642218}
+  - component: {fileID: 9125420726743642219}
   m_Layer: 0
   m_Name: Mesa.004
   m_TagString: Untagged
@@ -5475,6 +5756,25 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -4817896044980453980, guid: 5c7f40f2adb33e1469293849e9285541, type: 3}
+--- !u!114 &8243796663189007146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2022348795452525427}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fffbb9678d1be944e94675316d32deed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SearchableDesk
+  prompt: Search
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  emptyMessage: Nothing here.
+  foundMessage: Oh, a paper clip!
+  hiddenItem: {fileID: 0}
 --- !u!1 &8275705272595511314
 GameObject:
   m_ObjectHideFlags: 0
@@ -5620,6 +5920,25 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 9085981900417226800, guid: 5c7f40f2adb33e1469293849e9285541, type: 3}
+--- !u!114 &8466241135332705182
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7194061327403414335}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fffbb9678d1be944e94675316d32deed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SearchableDesk
+  prompt: Search
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  emptyMessage: Nothing here.
+  foundMessage: Oh, a paper clip!
+  hiddenItem: {fileID: 0}
 --- !u!23 &8515089518215884232
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -5803,6 +6122,25 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 5821421956000549990, guid: 5c7f40f2adb33e1469293849e9285541, type: 3}
+--- !u!114 &8648391357183185757
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1349486520061829935}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fffbb9678d1be944e94675316d32deed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SearchableDesk
+  prompt: Search
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  emptyMessage: Nothing here.
+  foundMessage: Oh, a paper clip!
+  hiddenItem: {fileID: 0}
 --- !u!33 &8648596325606238701
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -6045,6 +6383,25 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6221974638755884312, guid: 5c7f40f2adb33e1469293849e9285541, type: 3}
+--- !u!114 &8760203240025393520
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3871117327770622165}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fffbb9678d1be944e94675316d32deed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SearchableDesk
+  prompt: Search
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  emptyMessage: Nothing here.
+  foundMessage: Oh, a paper clip!
+  hiddenItem: {fileID: 0}
 --- !u!1 &8770656911892172504
 GameObject:
   m_ObjectHideFlags: 0
@@ -6377,6 +6734,25 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 1849546270093146222, guid: 5c7f40f2adb33e1469293849e9285541, type: 3}
+--- !u!114 &9125420726743642219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8066589041362897541}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fffbb9678d1be944e94675316d32deed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SearchableDesk
+  prompt: Search
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  emptyMessage: Nothing here.
+  foundMessage: Oh, a paper clip!
+  hiddenItem: {fileID: 0}
 --- !u!33 &9217277766749998727
 MeshFilter:
   m_ObjectHideFlags: 0
