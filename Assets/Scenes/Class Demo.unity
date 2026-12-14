@@ -669,7 +669,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8416021631335978076, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 675423396}
   m_SourcePrefab: {fileID: 100100000, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
 --- !u!4 &675423393 stripped
 Transform:
@@ -681,12 +684,35 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7594545085595284718, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
   m_PrefabInstance: {fileID: 675423392}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 675423395}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: db08d47a09ca12b4481d048c2a8ae5c4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HoldableItem
+--- !u!1 &675423395 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8416021631335978076, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+  m_PrefabInstance: {fileID: 675423392}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &675423396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 675423395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d02c633238b2f264f95a0186ec7970a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ImportantItem
+  outlineColor: {r: 1, g: 0.82, b: 0.1, a: 1}
+  outlineWidth: 5
+  depthBias: 0.4
+  pulse: 1
+  visibleDistance: 0
+  important: 1
 --- !u!1 &1170167658
 GameObject:
   m_ObjectHideFlags: 0
@@ -4989,8 +5015,9 @@ GameObject:
   - component: {fileID: 2786758342737970410}
   - component: {fileID: 7978130091578852281}
   - component: {fileID: 7978130091578852282}
+  - component: {fileID: 7978130091578852283}
   m_Layer: 0
-  m_Name: Cubo.009
+  m_Name: Door
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5892,6 +5919,24 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   puzzle: {fileID: 1505953808}
+--- !u!114 &7978130091578852283
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7215939194533479383}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d02c633238b2f264f95a0186ec7970a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ImportantItem
+  outlineColor: {r: 1, g: 0.82, b: 0.1, a: 1}
+  outlineWidth: 5
+  depthBias: 0.4
+  pulse: 1
+  visibleDistance: 0
+  important: 1
 --- !u!4 &8004915714967871690
 Transform:
   m_ObjectHideFlags: 0

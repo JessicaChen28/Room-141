@@ -103,6 +103,15 @@ public class Inventory : MonoBehaviour
         Changed?.Invoke();
     }
 
+    static void DrawBorder(Rect r, Color color, float t)
+    {
+        GUI.color = color;
+        GUI.DrawTexture(new Rect(r.x, r.y, r.width, t), Texture2D.whiteTexture);
+        GUI.DrawTexture(new Rect(r.x, r.yMax - t, r.width, t), Texture2D.whiteTexture);
+        GUI.DrawTexture(new Rect(r.x, r.y, t, r.height), Texture2D.whiteTexture);
+        GUI.DrawTexture(new Rect(r.xMax - t, r.y, t, r.height), Texture2D.whiteTexture);
+    }
+
     void OnGUI()
     {
         if (slots == null) return;
@@ -130,6 +139,10 @@ public class Inventory : MonoBehaviour
             GUI.color = i == selected ? Color.black : Color.white;
             string label = (i + 1) + (slots[i] != null ? "\n" + slots[i].DisplayName : "");
             GUI.Label(rect, label, slotStyle);
+
+            // Gold frame around important items
+            if (slots[i] != null && slots[i].TryGetComponent(out ImportantItem important) && important.IsImportant)
+                DrawBorder(rect, important.OutlineColor, 3f);
         }
         GUI.color = Color.white;
 
