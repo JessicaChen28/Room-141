@@ -519,6 +519,41 @@ Transform:
   - {fileID: 150920912}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &533674567
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 533674568}
+  m_Layer: 0
+  m_Name: Walls
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &533674568
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 533674567}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -5.22999, y: 2.20198, z: -4.17809}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2681973557897893492}
+  - {fileID: 6000634041542168544}
+  - {fileID: 6780138853904236086}
+  - {fileID: 8286899665085428793}
+  m_Father: {fileID: 1880661217221781554}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &537883721
 GameObject:
   m_ObjectHideFlags: 0
@@ -1195,7 +1230,7 @@ GameObject:
   - component: {fileID: 5063243995805136297}
   - component: {fileID: 5063243995805136298}
   m_Layer: 0
-  m_Name: Mesa
+  m_Name: Table
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1343,7 +1378,7 @@ GameObject:
   - component: {fileID: 1121297696304868611}
   - component: {fileID: 6790745240287220207}
   m_Layer: 0
-  m_Name: Plane
+  m_Name: Floor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1464,7 +1499,7 @@ GameObject:
   - component: {fileID: 8045987089153427042}
   - component: {fileID: 8813911606259904190}
   m_Layer: 0
-  m_Name: Cilindro.001
+  m_Name: Fan 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1499,7 +1534,7 @@ GameObject:
   - component: {fileID: 7153132749649240048}
   - component: {fileID: 7153132749649240049}
   m_Layer: 0
-  m_Name: Cilindro
+  m_Name: Plate
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1602,7 +1637,7 @@ GameObject:
   - component: {fileID: 5447985100351223383}
   - component: {fileID: 5447985100351223384}
   m_Layer: 0
-  m_Name: Mesa.007
+  m_Name: Table 7
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1723,7 +1758,7 @@ GameObject:
   - component: {fileID: 334870263078387476}
   - component: {fileID: 6413809545414704999}
   m_Layer: 0
-  m_Name: Cubo.008
+  m_Name: Dark brown book
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1857,7 +1892,7 @@ GameObject:
   - component: {fileID: 8648391357183185756}
   - component: {fileID: 8648391357183185757}
   m_Layer: 0
-  m_Name: Mesa.002
+  m_Name: Table 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1925,7 +1960,7 @@ GameObject:
   - component: {fileID: 8036793428793959540}
   - component: {fileID: 8036793428793959541}
   m_Layer: 0
-  m_Name: Sillas.002
+  m_Name: Chair 3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1952,7 +1987,7 @@ GameObject:
   - component: {fileID: 4180925284776439718}
   - component: {fileID: 4180925284776439719}
   m_Layer: 0
-  m_Name: Mesa Profesor
+  m_Name: Professor Table
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2079,10 +2114,7 @@ Transform:
   - {fileID: 8004915714967871690}
   - {fileID: 3168094540398132363}
   - {fileID: 6825285901621050492}
-  - {fileID: 2681973557897893492}
-  - {fileID: 6000634041542168544}
-  - {fileID: 8286899665085428793}
-  - {fileID: 6780138853904236086}
+  - {fileID: 533674568}
   - {fileID: 6386366606836656683}
   - {fileID: 5218790242496481251}
   - {fileID: 6791349823503498626}
@@ -2142,7 +2174,7 @@ GameObject:
   - component: {fileID: 8243796663189007145}
   - component: {fileID: 8243796663189007146}
   m_Layer: 0
-  m_Name: Mesa.008
+  m_Name: Table 8
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2256,7 +2288,7 @@ GameObject:
   - component: {fileID: 5333685885884880543}
   - component: {fileID: 5333685885884880544}
   m_Layer: 0
-  m_Name: Mesa.006
+  m_Name: Table 6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2373,7 +2405,7 @@ GameObject:
   - component: {fileID: 6705316442023146508}
   - component: {fileID: 8648596325606238702}
   m_Layer: 0
-  m_Name: Sillas.011
+  m_Name: Chair 12
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2463,12 +2495,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7297442808920641481}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: -5.3658843, y: 2.528, z: -2.6590261}
-  m_LocalScale: {x: 100, y: 149.5839, z: 191.1535}
+  m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071067}
+  m_LocalPosition: {x: -0.1358943, y: 0.32602, z: 1.519064}
+  m_LocalScale: {x: 100, y: 149.58388, z: 191.15349}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1880661217221781554}
+  m_Father: {fileID: 533674568}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &2727295035847190671
 MeshRenderer:
@@ -2589,7 +2621,7 @@ GameObject:
   - component: {fileID: 8691203778156853327}
   - component: {fileID: 8691203778156853328}
   m_Layer: 0
-  m_Name: Cilindro.003
+  m_Name: Chalk 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2687,7 +2719,7 @@ GameObject:
   - component: {fileID: 8877268389010750757}
   - component: {fileID: 8877268389010750758}
   m_Layer: 0
-  m_Name: Cilindro.002
+  m_Name: Chalk
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2786,7 +2818,7 @@ GameObject:
   - component: {fileID: 2239450385840413951}
   - component: {fileID: 4858669535006469626}
   m_Layer: 0
-  m_Name: Sillas.004
+  m_Name: Chair 5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2806,7 +2838,7 @@ GameObject:
   - component: {fileID: 7639981272479026023}
   - component: {fileID: 7639981272479026024}
   m_Layer: 0
-  m_Name: Mesa.009
+  m_Name: Table 9
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2826,7 +2858,7 @@ GameObject:
   - component: {fileID: 5137445105149267523}
   - component: {fileID: 5137445105149267524}
   m_Layer: 0
-  m_Name: Mesa.011
+  m_Name: Table 11
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2925,7 +2957,7 @@ GameObject:
   - component: {fileID: 7869318423157088044}
   - component: {fileID: 7869318423157088045}
   m_Layer: 0
-  m_Name: Sillas.007
+  m_Name: Chair 8
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3056,7 +3088,7 @@ GameObject:
   - component: {fileID: 6095004397810192561}
   - component: {fileID: 6636133760178225114}
   m_Layer: 0
-  m_Name: Manzana
+  m_Name: Apple
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3107,7 +3139,7 @@ GameObject:
   - component: {fileID: 8760203240025393519}
   - component: {fileID: 8760203240025393520}
   m_Layer: 0
-  m_Name: Mesa.001
+  m_Name: Table 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3239,7 +3271,7 @@ GameObject:
   - component: {fileID: 5875104293802501648}
   - component: {fileID: 7234324645820424242}
   m_Layer: 0
-  m_Name: Sillas.001
+  m_Name: Chair 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3535,7 +3567,7 @@ GameObject:
   - component: {fileID: 6118138345237466868}
   - component: {fileID: 6118138345237466869}
   m_Layer: 0
-  m_Name: Cubo.006
+  m_Name: Brown book
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3890,7 +3922,7 @@ GameObject:
   - component: {fileID: 8143857531976332379}
   - component: {fileID: 8143857531976332380}
   m_Layer: 0
-  m_Name: Sillas.013
+  m_Name: Chair 14
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4045,7 +4077,7 @@ GameObject:
   - component: {fileID: 1749806824732423793}
   - component: {fileID: 9217277766749998728}
   m_Layer: 0
-  m_Name: Cubo.010
+  m_Name: White book
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4064,7 +4096,7 @@ GameObject:
   - component: {fileID: 6460401582654508321}
   - component: {fileID: 6460401582654508322}
   m_Layer: 0
-  m_Name: Pizarron.001
+  m_Name: Chalkboard 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4231,11 +4263,11 @@ Transform:
   m_GameObject: {fileID: 7592876385563315772}
   serializedVersion: 2
   m_LocalRotation: {x: 0.5, y: 0.49999997, z: 0.5, w: -0.5}
-  m_LocalPosition: {x: 4.0375752, y: 2.528, z: -10.129613}
+  m_LocalPosition: {x: 9.267565, y: 0.32602, z: -5.951523}
   m_LocalScale: {x: 100, y: 187.88467, z: 191.1535}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1880661217221781554}
+  m_Father: {fileID: 533674568}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &6053050787510252082
 GameObject:
@@ -4251,7 +4283,7 @@ GameObject:
   - component: {fileID: 7176539640304398005}
   - component: {fileID: 7176539640304398006}
   m_Layer: 0
-  m_Name: Mesa.003
+  m_Name: Table 3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4398,7 +4430,7 @@ GameObject:
   - component: {fileID: 5671422674083788567}
   - component: {fileID: 8913463130406773547}
   m_Layer: 0
-  m_Name: Sillas.006
+  m_Name: Chair 7
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4566,7 +4598,7 @@ GameObject:
   - component: {fileID: 1274024216687743132}
   - component: {fileID: 6550362426710289615}
   m_Layer: 0
-  m_Name: Plane.001
+  m_Name: Roof
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4622,7 +4654,7 @@ GameObject:
   - component: {fileID: 2148848059507115268}
   - component: {fileID: 7203681763130625578}
   m_Layer: 0
-  m_Name: Cubo.005
+  m_Name: Green book
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4720,11 +4752,11 @@ Transform:
   m_GameObject: {fileID: 604751246569037755}
   serializedVersion: 2
   m_LocalRotation: {x: 0.5, y: 0.49999997, z: 0.5, w: -0.5}
-  m_LocalPosition: {x: 4.0375752, y: 2.528, z: 4.8747516}
+  m_LocalPosition: {x: 9.267565, y: 0.32602, z: 9.052841}
   m_LocalScale: {x: 100, y: 187.88467, z: 191.1535}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1880661217221781554}
+  m_Father: {fileID: 533674568}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &6790745240287220206
 MeshFilter:
@@ -4807,7 +4839,7 @@ GameObject:
   - component: {fileID: 8842014113788064081}
   - component: {fileID: 8842014113788064082}
   m_Layer: 0
-  m_Name: Sillas
+  m_Name: Chair
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4834,7 +4866,7 @@ GameObject:
   - component: {fileID: 7889531124963137323}
   - component: {fileID: 7889531124963137324}
   m_Layer: 0
-  m_Name: Pizarron
+  m_Name: Chalkboard
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4970,7 +5002,7 @@ GameObject:
   - component: {fileID: 8466241135332705181}
   - component: {fileID: 8466241135332705182}
   m_Layer: 0
-  m_Name: Mesa.010
+  m_Name: Table 10
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5143,7 +5175,7 @@ GameObject:
   - component: {fileID: 7347828710289143526}
   - component: {fileID: 7347828710289143527}
   m_Layer: 0
-  m_Name: Mesa.005
+  m_Name: Table 5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5233,7 +5265,7 @@ GameObject:
   - component: {fileID: 2316677613001275544}
   - component: {fileID: 7421329119893504235}
   m_Layer: 0
-  m_Name: Sillas.003
+  m_Name: Chair 4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5282,7 +5314,7 @@ GameObject:
   - component: {fileID: 2727295035847190671}
   - component: {fileID: 7545988067310706179}
   m_Layer: 0
-  m_Name: Sillas.005
+  m_Name: Chair 6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5323,7 +5355,7 @@ GameObject:
   - component: {fileID: 1371465102419999409}
   - component: {fileID: 7557871227418145260}
   m_Layer: 0
-  m_Name: Sillas.010
+  m_Name: Chair 11
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5650,7 +5682,7 @@ GameObject:
   - component: {fileID: 7307863109290611887}
   - component: {fileID: 7782140570306766330}
   m_Layer: 0
-  m_Name: Sillas.009
+  m_Name: Chair 10
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5841,7 +5873,7 @@ GameObject:
   - component: {fileID: 7621763929046475207}
   - component: {fileID: 7924682552131289344}
   m_Layer: 0
-  m_Name: Cubo.007
+  m_Name: White book
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6153,7 +6185,7 @@ GameObject:
   - component: {fileID: 9125420726743642218}
   - component: {fileID: 9125420726743642219}
   m_Layer: 0
-  m_Name: Mesa.004
+  m_Name: Table 4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6243,7 +6275,7 @@ GameObject:
   - component: {fileID: 754345229984934769}
   - component: {fileID: 8231203570338165306}
   m_Layer: 0
-  m_Name: Cubo.001
+  m_Name: Red book
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6370,7 +6402,7 @@ GameObject:
   - component: {fileID: 4751234093127984704}
   - component: {fileID: 8275705272595511315}
   m_Layer: 0
-  m_Name: Cubo.004
+  m_Name: Yellow book
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6402,12 +6434,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 90563138231952296}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: 13.308816, y: 2.528, z: -2.6590261}
-  m_LocalScale: {x: 100, y: 149.5839, z: 191.1535}
+  m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071067}
+  m_LocalPosition: {x: 18.538807, y: 0.32602, z: 1.519064}
+  m_LocalScale: {x: 100, y: 149.58388, z: 191.15349}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1880661217221781554}
+  m_Father: {fileID: 533674568}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!64 &8286899665085428794
 MeshCollider:
@@ -6605,7 +6637,7 @@ GameObject:
   - component: {fileID: 4366060304647846660}
   - component: {fileID: 8568180512472728884}
   m_Layer: 0
-  m_Name: Cilindro.004
+  m_Name: Fan 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6646,7 +6678,7 @@ GameObject:
   - component: {fileID: 3936422030965128410}
   - component: {fileID: 8609801016516597523}
   m_Layer: 0
-  m_Name: Sillas.008
+  m_Name: Chair 9
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6766,7 +6798,7 @@ GameObject:
   - component: {fileID: 621853337514234284}
   - component: {fileID: 8673304055517260378}
   m_Layer: 0
-  m_Name: Cubo.002
+  m_Name: Open book
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6870,7 +6902,7 @@ GameObject:
   - component: {fileID: 4178101389133780389}
   - component: {fileID: 8698686365091349339}
   m_Layer: 0
-  m_Name: Cubo.003
+  m_Name: Pink book
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6997,7 +7029,7 @@ GameObject:
   - component: {fileID: 4584344249709579163}
   - component: {fileID: 8770656911892172505}
   m_Layer: 0
-  m_Name: Sillas.012
+  m_Name: Chair 13
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
