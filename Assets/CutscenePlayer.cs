@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.InputSystem;
@@ -23,6 +24,7 @@ public class CutscenePlayer : MonoBehaviour
     VideoPlayer vp;
     AudioSource audioSrc;
     bool ready;
+    bool finishing;
     float startedAt;
     GUIStyle hint;
 
@@ -40,8 +42,8 @@ public class CutscenePlayer : MonoBehaviour
 
         IsPlaying = true;
         ready = false;
+        finishing = false;
         startedAt = Time.unscaledTime;
-        // if (MusicManager.Instance != null) MusicManager.Instance.Pause(true);
         onStarted?.Invoke();
 
         audioSrc = gameObject.AddComponent<AudioSource>();
@@ -73,28 +75,51 @@ public class CutscenePlayer : MonoBehaviour
 
     void Update()
     {
-        if (IsPlaying && allowSkip && SkipPressed()) Finish();
+        if (IsPlaying && !finishing && allowSkip && SkipPressed()) Finish();
     }
 
     void Finish()
     {
-        if (!IsPlaying) return;
-        IsPlaying = false;
-        if (vp != null) { vp.Stop(); Destroy(vp); }
-        if (audioSrc != null) Destroy(audioSrc);
+        if (finishing) return;
+        finishing = true;
+
+        if (vp != null) { vp.Stop(); Destroy(vp); vp = null; }
+        if (audioSrc != null) { Destroy(audioSrc); audioSrc = null; }
+
         Complete();
     }
 
     void Complete()
     {
-        // if (MusicManager.Instance != null) MusicManager.Instance.Pause(false);
         onFinished?.Invoke();
 
-        if (string.IsNullOrEmpty(loadSceneWhenDone)) return;
+        // Staying in this scene: release the menu again.
+        if (string.IsNullOrEmpty(loadSceneWhenDone))
+        {
+            IsPlaying = false;
+            return;
+        }
+
         if (Application.CanStreamedLevelBeLoaded(loadSceneWhenDone))
-            SceneManager.LoadScene(loadSceneWhenDone);
+        {
+            // IsPlaying stays true so the menu stays hidden and the black screen keeps drawing.
+            // It resets in Awake() of the next scene.
+            StartCoroutine(LoadRoutine());
+        }
         else
+        {
             Debug.LogError("CutscenePlayer: scene '" + loadSceneWhenDone + "' can't be loaded. Add it to Build Settings and check the name.", this);
+            IsPlaying = false;
+        }
+    }
+
+    IEnumerator LoadRoutine()
+    {
+        // Let a couple of frames render the black screen first so the freeze isn't visible.
+        yield return null;
+        yield return null;
+        var op = SceneManager.LoadSceneAsync(loadSceneWhenDone);
+        while (op != null && !op.isDone) yield return null;
     }
 
     void OnGUI()
@@ -103,7 +128,7 @@ public class CutscenePlayer : MonoBehaviour
 
         // Backup skip that works even if the Input System isn't picking up the keyboard.
         var e = Event.current;
-        if (allowSkip && e.type == EventType.KeyDown && Time.unscaledTime - startedAt > 0.5f &&
+        if (allowSkip && !finishing && e.type == EventType.KeyDown && Time.unscaledTime - startedAt > 0.5f &&
             (e.keyCode == KeyCode.Space || e.keyCode == KeyCode.Escape || e.keyCode == KeyCode.Return))
         {
             Finish();
@@ -123,7 +148,7 @@ public class CutscenePlayer : MonoBehaviour
             GUI.DrawTexture(new Rect((Screen.width - w) * 0.5f, (Screen.height - h) * 0.5f, w, h), vp.texture, ScaleMode.StretchToFill, false);
         }
 
-        if (allowSkip)
+        if (allowSkip && !finishing)
         {
             if (hint == null) hint = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.LowerRight, fontSize = 14 };
             hint.normal.textColor = new Color(1, 1, 1, 0.5f);
