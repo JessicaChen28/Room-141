@@ -14,6 +14,8 @@ public class SwingDoor : Interactable
     [SerializeField] float duration = 0.6f;
     [SerializeField] bool locked = false;
     [SerializeField] string lockedMessage = "Locked";
+    [Tooltip("Optional. If set, a locked door unlocks when the player has an item with this name in their inventory.")]
+    [SerializeField] string keyName = "";
     [Tooltip("Other leaf of a double door. It opens and closes together with this one.")]
     [SerializeField] SwingDoor partner;
     [Tooltip("Any other doors that should open and close with this one, e.g. a room's own door right behind a hallway door.")]
@@ -40,14 +42,32 @@ public class SwingDoor : Interactable
     {
         if (locked)
         {
-            player.ShowMessage(lockedMessage);
-            return;
+            if (!PlayerHasKey(player))
+            {
+                player.ShowMessage(lockedMessage);
+                return;
+            }
+            locked = false;
+            if (partner != null) partner.locked = false;
+            player.ShowMessage("Unlocked with the " + keyName.ToLower() + ".");
         }
         SetOpen(!open, player.transform.position);
         if (partner != null) partner.SetOpen(open, player.transform.position);
         foreach (var door in linked)
             if (door != null) door.SetOpen(open, player.transform.position);
         base.Interact(player);
+    }
+
+    bool PlayerHasKey(PlayerInteractor player)
+    {
+        var inventory = player.Inventory;
+        if (string.IsNullOrEmpty(keyName) || inventory == null) return false;
+        for (int i = 0; i < inventory.Capacity; i++)
+        {
+            var held = inventory.GetItem(i);
+            if (held != null && held.DisplayName == keyName) return true;
+        }
+        return false;
     }
 
     public void Toggle(PlayerInteractor player)
