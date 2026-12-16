@@ -80,7 +80,7 @@ public class HoldableItem : Interactable
         body.isKinematic = true;
         foreach (var c in colliders) c.enabled = false;
 
-        transform.SetParent(holdPoint, false);
+        transform.SetParent(holdPoint, true);   // true = keep the item's size, even if its room is scaled
         transform.localPosition = Vector3.zero;
         transform.localRotation = Quaternion.identity;
         gameObject.SetActive(true);
@@ -91,7 +91,7 @@ public class HoldableItem : Interactable
     {
         body.isKinematic = true;
         foreach (var c in colliders) c.enabled = false;
-        transform.SetParent(holdPoint, false);
+        transform.SetParent(holdPoint, true);
         gameObject.SetActive(false);
     }
 
