@@ -37,6 +37,7 @@ public class LockpickPuzzle : MonoBehaviour
         NewZone();
 
         IsActive = true;
+        InputLock.Push();
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
         onOpened?.Invoke();
@@ -47,6 +48,7 @@ public class LockpickPuzzle : MonoBehaviour
     void Close(bool success)
     {
         IsActive = false;
+        InputLock.Pop();
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
         onClosed?.Invoke();
@@ -127,5 +129,11 @@ public class LockpickPuzzle : MonoBehaviour
 
         if (GUI.Button(new Rect(panel.center.x - 120, panel.y + 215, 110, 40), "Pick")) Attempt();
         if (GUI.Button(new Rect(panel.center.x + 10, panel.y + 215, 110, 40), "Cancel")) Close(false);
+    }
+
+    // safety net if puzzle is destroyed or disabled while open
+    void OnDisable()                            
+    {                                           
+        if (IsActive) { IsActive = false; InputLock.Pop(); }
     }
 }
