@@ -18354,6 +18354,7 @@ GameObject:
   - component: {fileID: 230441147}
   - component: {fileID: 230441146}
   - component: {fileID: 230441151}
+  - component: {fileID: 230441152}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -18463,6 +18464,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerWallet
   goal: 5
+--- !u!114 &230441152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 230441145}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ede9917ee9893f54fb237689b4dfdd61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerInputFreezer
+  disableWhileLocked:
+  - {fileID: 230441148}
 --- !u!1 &232635915
 GameObject:
   m_ObjectHideFlags: 0
