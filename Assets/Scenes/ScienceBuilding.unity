@@ -59711,47 +59711,47 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1880661217221781554}
+    m_TransformParent: {fileID: 4843799155357873468}
     m_Modifications:
     - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
       propertyPath: m_LocalScale.x
-      value: 15.600954
+      value: 1.6683209
       objectReference: {fileID: 0}
     - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
       propertyPath: m_LocalScale.y
-      value: 15.600954
+      value: 1.6683211
       objectReference: {fileID: 0}
     - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
       propertyPath: m_LocalScale.z
-      value: 15.600954
+      value: 1.668321
       objectReference: {fileID: 0}
     - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5.2401624
+      value: 0.054929163
       objectReference: {fileID: 0}
     - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.152924
+      value: 0.06676613
       objectReference: {fileID: 0}
     - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.87712425
+      value: 0.08614795
       objectReference: {fileID: 0}
     - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.64042586
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.7377401
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.1396497
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.16153131
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1501020862794679364, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -59842,6 +59842,17 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.0069110133, y: 0.0146211935, z: 0.00095534377}
   m_Center: {x: -0.00093259744, y: 0.006591016, z: 5.820766e-10}
+--- !u!114 &675423403 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7594545085595284718, guid: 613291561c4623a4b8cd52dbee7f91dc, type: 3}
+  m_PrefabInstance: {fileID: 675423392}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 675423395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db08d47a09ca12b4481d048c2a8ae5c4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoldableItem
 --- !u!1 &676448349
 GameObject:
   m_ObjectHideFlags: 0
@@ -186889,7 +186900,6 @@ Transform:
   - {fileID: 857746092158557855}
   - {fileID: 2957810622895092472}
   - {fileID: 738044123}
-  - {fileID: 675423393}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2022348795452525427
@@ -188390,7 +188400,8 @@ Transform:
   m_LocalPosition: {x: 4.788694, y: 0.090691134, z: 1.5730265}
   m_LocalScale: {x: 9.35129, y: 9.35129, z: 9.35129}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 675423393}
   m_Father: {fileID: 1880661217221781554}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &4858669535006469625
@@ -188723,7 +188734,7 @@ MonoBehaviour:
       m_Calls: []
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
-  hiddenItem: {fileID: 0}
+  hiddenItem: {fileID: 675423403}
 --- !u!33 &5486907735989287400
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -190889,7 +190900,7 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
-  displayName: 
+  displayName: Eraser
   dropForwardSpeed: 1.5
 --- !u!23 &8045987089153427042
 MeshRenderer:
