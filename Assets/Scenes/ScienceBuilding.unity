@@ -53971,7 +53971,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1326370309}
+  m_Father: {fileID: 1994748705}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!108 &611038081
 Light:
@@ -53984,7 +53984,7 @@ Light:
   serializedVersion: 13
   m_Type: 2
   m_Color: {r: 1, g: 0.95, b: 0.85, a: 1}
-  m_Intensity: 0.26
+  m_Intensity: 2.6
   m_Range: 7.5
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -86096,7 +86096,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1326370309}
+  m_Father: {fileID: 1994748705}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!108 &1006379153
 Light:
@@ -86109,7 +86109,7 @@ Light:
   serializedVersion: 13
   m_Type: 2
   m_Color: {r: 1, g: 0.95, b: 0.85, a: 1}
-  m_Intensity: 0.26
+  m_Intensity: 2.6
   m_Range: 7.5
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -114337,10 +114337,6 @@ Transform:
   - {fileID: 1701868759}
   - {fileID: 452902276}
   - {fileID: 719309381}
-  - {fileID: 1467858883}
-  - {fileID: 1006379152}
-  - {fileID: 1389826297}
-  - {fileID: 611038080}
   - {fileID: 1782503493}
   - {fileID: 2074670761}
   - {fileID: 640410215}
@@ -119953,7 +119949,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1326370309}
+  m_Father: {fileID: 1994748705}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!108 &1389826298
 Light:
@@ -119966,7 +119962,7 @@ Light:
   serializedVersion: 13
   m_Type: 2
   m_Color: {r: 1, g: 0.95, b: 0.85, a: 1}
-  m_Intensity: 0.26
+  m_Intensity: 2.6
   m_Range: 7.5
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -130066,7 +130062,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1326370309}
+  m_Father: {fileID: 1994748705}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!108 &1467858884
 Light:
@@ -130079,7 +130075,7 @@ Light:
   serializedVersion: 13
   m_Type: 2
   m_Color: {r: 1, g: 0.95, b: 0.85, a: 1}
-  m_Intensity: 0.26
+  m_Intensity: 2.6
   m_Range: 7.5
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -173175,6 +173171,41 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1993587199}
   m_Mesh: {fileID: -8647411460541230140, guid: 5c7f40f2adb33e1469293849e9285541, type: 3}
+--- !u!1 &1994748704
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1994748705}
+  m_Layer: 0
+  m_Name: B141_Lights
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1994748705
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1994748704}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1467858883}
+  - {fileID: 1006379152}
+  - {fileID: 1389826297}
+  - {fileID: 611038080}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1997999081
 GameObject:
   m_ObjectHideFlags: 0
@@ -191925,3 +191956,4 @@ SceneRoots:
   - {fileID: 499471094}
   - {fileID: 1766390735}
   - {fileID: 1075449477}
+  - {fileID: 1994748705}
