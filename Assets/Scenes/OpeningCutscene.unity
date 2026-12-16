@@ -145,7 +145,7 @@ VideoPlayer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 680821516}
   m_Enabled: 1
-  m_VideoClip: {fileID: 32900000, guid: 5bfd84a7f28d4104d979e45f025de062, type: 3}
+  m_VideoClip: {fileID: 32900000, guid: 9a7c499d41d0ca84dbdb137f08e52e8a, type: 3}
   m_TargetCameraAlpha: 1
   m_TargetCamera3DLayout: 0
   m_TargetCamera: {fileID: 1826577832}
@@ -197,10 +197,18 @@ MonoBehaviour:
   m_GameObject: {fileID: 680821516}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e599e42b02c657b4cad18ec8d9a3ff7e, type: 3}
+  m_Script: {fileID: 11500000, guid: d30fc363a0a48d148882ba6a3618d942, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OpeningCutscene
-  nextSceneName: Class Demo
+  clip: {fileID: 32900000, guid: 9a7c499d41d0ca84dbdb137f08e52e8a, type: 3}
+  allowSkip: 1
+  loadSceneWhenDone: ScienceBuilding
+  onStarted:
+    m_PersistentCalls:
+      m_Calls: []
+  onFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1826577829
 GameObject:
   m_ObjectHideFlags: 0
