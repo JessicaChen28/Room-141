@@ -105810,6 +105810,7 @@ Transform:
   - {fileID: 1480076028}
   - {fileID: 1851189118}
   - {fileID: 1056434459}
+  - {fileID: 1248209841}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1230018490
@@ -107530,6 +107531,55 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1247957086}
   m_Mesh: {fileID: -8620925262028431389, guid: 7ab63061358801f488d75d9c35dc8b26, type: 3}
+--- !u!1 &1248209840
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1248209841}
+  - component: {fileID: 1248209842}
+  m_Layer: 0
+  m_Name: ScalePopup
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1248209841
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1248209840}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1228454347}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1248209842
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1248209840}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31dbfc03e9f89694da7ea643ed89af19, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScalePuzzle2D
+  panelSize: {x: 820, y: 540}
+  degreesPerGram: 2
+  maxTilt: 14
+  holdSeconds: 1.5
+  maxRocksOnPan: 6
 --- !u!1 &1249064438
 GameObject:
   m_ObjectHideFlags: 0
@@ -133170,6 +133220,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1492791798}
   - component: {fileID: 1492791799}
+  - component: {fileID: 1492791800}
   m_Layer: 0
   m_Name: analytical_lab_instruments
   m_TagString: Untagged
@@ -133219,6 +133270,39 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1492791800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1492791797}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55ad6102ce003bd429a30b0b862945da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleStation
+  prompt: Use scale
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  puzzle: {fileID: 1248209842}
+  rocks:
+  - label: 
+    weight: 100
+    image: {fileID: 0}
+    color: {r: 0.5450981, g: 0, b: 0, a: 1}
+  - label: 
+    weight: 50
+    image: {fileID: 0}
+    color: {r: 0.1803922, g: 0.5450981, b: 0.3411765, a: 1}
+  - label: 
+    weight: 200
+    image: {fileID: 0}
+    color: {r: 0.5176471, g: 0.4392157, b: 1, a: 1}
+  referenceWeight: 150
+  code: 6769
+  showWeights: 0
 --- !u!1 &1493755178
 GameObject:
   m_ObjectHideFlags: 0
@@ -188981,7 +189065,7 @@ MonoBehaviour:
     image: {fileID: 0}
     color: {r: 0, g: 0, b: 0, a: 0}
     startCenter: {x: 0, y: 0}
-    size: {x: 0, y: 0}
+    size: {x: 0.5, y: 0.5}
   - label: 
     image: {fileID: 0}
     color: {r: 0.8627452, g: 0.07843138, b: 0.2352941, a: 1}
@@ -189078,7 +189162,7 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
-  puzzle: {fileID: 0}
+  puzzle: {fileID: 1570974710}
   clutter: []
   hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
@@ -189152,7 +189236,7 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
-  puzzle: {fileID: 0}
+  puzzle: {fileID: 1570974710}
   clutter: []
   hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
@@ -190242,7 +190326,7 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
-  puzzle: {fileID: 0}
+  puzzle: {fileID: 1570974710}
   clutter: []
   hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
@@ -190480,7 +190564,7 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
-  puzzle: {fileID: 0}
+  puzzle: {fileID: 1570974710}
   clutter: []
   hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
@@ -190859,7 +190943,7 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
-  puzzle: {fileID: 0}
+  puzzle: {fileID: 1570974710}
   clutter: []
   hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
@@ -191689,7 +191773,7 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
-  puzzle: {fileID: 0}
+  puzzle: {fileID: 1570974710}
   clutter: []
   hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
@@ -191856,7 +191940,7 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
-  puzzle: {fileID: 0}
+  puzzle: {fileID: 1570974710}
   clutter: []
   hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
@@ -192061,7 +192145,7 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
-  puzzle: {fileID: 0}
+  puzzle: {fileID: 1570974710}
   clutter: []
   hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
@@ -192679,7 +192763,7 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
-  puzzle: {fileID: 0}
+  puzzle: {fileID: 1570974710}
   clutter: []
   hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
