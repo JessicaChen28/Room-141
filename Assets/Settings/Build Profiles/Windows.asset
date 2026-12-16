@@ -28,7 +28,7 @@ MonoBehaviour:
   - m_enabled: 0
     m_path: Assets/Scenes/Class Demo.unity
     m_guid: fb990a7c312d4ca4e81b867fc7446320
-  - m_enabled: 1
+  - m_enabled: 0
     m_path: Assets/Scenes/MainMenu.unity
     m_guid: 219d9c17081c4ef4a92dbd700624d405
   - m_enabled: 1

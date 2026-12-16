@@ -11887,8 +11887,8 @@ GameObject:
   - component: {fileID: 150920912}
   - component: {fileID: 150920915}
   - component: {fileID: 150920914}
-  - component: {fileID: 150920913}
   - component: {fileID: 150920916}
+  - component: {fileID: 150920917}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -11913,20 +11913,6 @@ Transform:
   - {fileID: 1170167659}
   m_Father: {fileID: 230441150}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &150920913
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 150920911}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 17f540218ac03404c9bb8ff88677b8f0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MouseLook
-  lookSpeed: 0.1
-  playerBody: {fileID: 230441150}
 --- !u!81 &150920914
 AudioListener:
   m_ObjectHideFlags: 0
@@ -12030,6 +12016,20 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &150920917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 150920911}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17f540218ac03404c9bb8ff88677b8f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MouseLook
+  lookSpeed: 0.1
+  playerBody: {fileID: 230441150}
 --- !u!1 &153282640
 GameObject:
   m_ObjectHideFlags: 0
@@ -19274,6 +19274,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInputFreezer
   disableWhileLocked:
   - {fileID: 230441148}
+  - {fileID: 230441147}
+  autoFindTypeNames:
+  - MouseLook
 --- !u!1 &232635915
 GameObject:
   m_ObjectHideFlags: 0
@@ -139797,6 +139800,62 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6708325138883685617, guid: f8e3a6ad67986ec45ae3cb6b176437b4, type: 3}
+--- !u!1 &1570974708
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1570974709}
+  - component: {fileID: 1570974710}
+  m_Layer: 0
+  m_Name: DeskSearchPuzzle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1570974709
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1570974708}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1880661217221781554}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1570974710
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1570974708}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80771a4e1e4227749b0460a093770475, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeskSearchPuzzle
+  deskSize: {x: 760, y: 460}
+  deskColor: {r: 0.45, g: 0.3, b: 0.18, a: 1}
+  deskImage: {fileID: 0}
+  targetImage: {fileID: 0}
+  targetColor: {r: 0.75, g: 0.78, b: 0.82, a: 1}
+  targetSize: {x: 64, y: 28}
+  onOpened:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1571212230
 GameObject:
   m_ObjectHideFlags: 0
@@ -187327,6 +187386,7 @@ Transform:
   - {fileID: 857746092158557855}
   - {fileID: 2957810622895092472}
   - {fileID: 738044123}
+  - {fileID: 1570974709}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2022348795452525427
@@ -188915,6 +188975,19 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+  puzzle: {fileID: 1570974710}
+  clutter:
+  - label: 
+    image: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 0}
+    startCenter: {x: 0, y: 0}
+    size: {x: 0, y: 0}
+  - label: 
+    image: {fileID: 0}
+    color: {r: 0.8627452, g: 0.07843138, b: 0.2352941, a: 1}
+    startCenter: {x: 0, y: 0}
+    size: {x: 0, y: 0}
+  hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
   hiddenItem: {fileID: 0}
@@ -189005,6 +189078,9 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+  puzzle: {fileID: 0}
+  clutter: []
+  hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
   hiddenItem: {fileID: 0}
@@ -189076,6 +189152,9 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+  puzzle: {fileID: 0}
+  clutter: []
+  hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
   hiddenItem: {fileID: 0}
@@ -189159,6 +189238,14 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+  puzzle: {fileID: 1570974710}
+  clutter:
+  - label: Book
+    image: {fileID: 0}
+    color: {r: 0, g: 0.3921569, b: 0, a: 1}
+    startCenter: {x: 0.74, y: 0.74}
+    size: {x: 0.5, y: 0.5}
+  hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
   hiddenItem: {fileID: 675423403}
@@ -190155,6 +190242,9 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+  puzzle: {fileID: 0}
+  clutter: []
+  hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
   hiddenItem: {fileID: 0}
@@ -190390,6 +190480,9 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+  puzzle: {fileID: 0}
+  clutter: []
+  hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
   hiddenItem: {fileID: 0}
@@ -190766,6 +190859,9 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+  puzzle: {fileID: 0}
+  clutter: []
+  hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
   hiddenItem: {fileID: 0}
@@ -191593,6 +191689,9 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+  puzzle: {fileID: 0}
+  clutter: []
+  hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
   hiddenItem: {fileID: 0}
@@ -191757,6 +191856,9 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+  puzzle: {fileID: 0}
+  clutter: []
+  hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
   hiddenItem: {fileID: 0}
@@ -191959,6 +192061,9 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+  puzzle: {fileID: 0}
+  clutter: []
+  hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
   hiddenItem: {fileID: 0}
@@ -192220,6 +192325,9 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+  puzzle: {fileID: 1570974710}
+  clutter: []
+  hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
   hiddenItem: {fileID: 0}
@@ -192571,6 +192679,9 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+  puzzle: {fileID: 0}
+  clutter: []
+  hiddenItemPos: {x: 0.5, y: 0.5}
   emptyMessage: Nothing here.
   foundMessage: Oh, a paper clip!
   hiddenItem: {fileID: 0}
