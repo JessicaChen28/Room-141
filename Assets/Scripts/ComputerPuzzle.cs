@@ -1,19 +1,39 @@
 using UnityEngine;
 
-/// <summary>
-/// Placeholder for a computer puzzle: pressing E marks it as solved.
-/// When the real puzzle exists, open it from Interact() and call Solve(player) once the player beats it.
-/// </summary>
 public class ComputerPuzzle : Interactable
 {
     [SerializeField] TrapdoorSequence sequence;
     [SerializeField, Range(0, 3)] int index;
+    [Tooltip("Drag the USB object from the Hierarchy that this computer needs.")]
+    [SerializeField] HoldableItem requiredUsb;
 
-    public override string GetPrompt(PlayerInteractor player) =>
-        sequence.IsSolved(index) ? null : "Solve puzzle " + (index + 1);
+    bool PlayerHasUsb(PlayerInteractor player)
+    {
+        var inv = player != null ? player.Inventory : null;
+        if (inv == null || requiredUsb == null) return false;
+        for (int i = 0; i < inv.Capacity; i++)
+            if (inv.GetItem(i) == requiredUsb) return true;
+        return false;
+    }
+
+    string UsbName => requiredUsb != null ? requiredUsb.DisplayName : "USB drive";
+
+    public override string GetPrompt(PlayerInteractor player)
+    {
+        if (sequence.IsSolved(index)) return null;
+        return PlayerHasUsb(player) ? "Insert " + UsbName : "Use computer";
+    }
 
     public override void Interact(PlayerInteractor player)
     {
+        if (!PlayerHasUsb(player))
+        {
+            if (player != null) player.ShowMessage("This computer needs the " + UsbName + ".");
+            return;
+        }
+
+        player.Inventory.Remove(requiredUsb);
+        Destroy(requiredUsb.gameObject);
         Solve(player);
     }
 
