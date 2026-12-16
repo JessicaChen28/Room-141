@@ -49,7 +49,7 @@ public class PhoneFlashlight : MonoBehaviour
 
     void OnGUI()
     {
-        if (!IsHeld || CutscenePlayer.IsPlaying) return;
+        if (!IsHeld) return; //edited
         if (hint == null) hint = new GUIStyle(GUI.skin.label) { fontSize = 14, alignment = TextAnchor.MiddleRight };
         GUI.color = Color.white;
         GUI.Label(new Rect(0, Screen.height - 150f, Screen.width - 20f, 24f), "[F] Flashlight " + (on ? "off" : "on"), hint);

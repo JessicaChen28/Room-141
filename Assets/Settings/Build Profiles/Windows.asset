@@ -23,14 +23,14 @@ MonoBehaviour:
   m_OverrideGlobalSceneList: 1
   m_Scenes:
   - m_enabled: 0
-    m_path: Assets/Scenes/OpeningCutscene.unity
-    m_guid: 6c611b39c51581d48b52d80d54051af6
-  - m_enabled: 0
     m_path: Assets/Scenes/Class Demo.unity
     m_guid: fb990a7c312d4ca4e81b867fc7446320
-  - m_enabled: 0
+  - m_enabled: 1
     m_path: Assets/Scenes/MainMenu.unity
     m_guid: 219d9c17081c4ef4a92dbd700624d405
+  - m_enabled: 1
+    m_path: Assets/Scenes/OpeningCutscene.unity
+    m_guid: 6c611b39c51581d48b52d80d54051af6
   - m_enabled: 1
     m_path: Assets/Scenes/ScienceBuilding.unity
     m_guid: a83726fcd0198624fb7286c07b452f3c
