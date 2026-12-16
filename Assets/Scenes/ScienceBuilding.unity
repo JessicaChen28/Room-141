@@ -59854,7 +59854,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 675423395}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d02c633238b2f264f95a0186ec7970a1, type: 3}
   m_Name: 
@@ -61182,6 +61182,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8e2067e9391ba0340be613d24391da10, type: 3}
       insertIndex: -1
       addedObject: {fileID: 689190368}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8e2067e9391ba0340be613d24391da10, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 689190373}
   m_SourcePrefab: {fileID: 100100000, guid: 8e2067e9391ba0340be613d24391da10, type: 3}
 --- !u!1 &689190367 stripped
 GameObject:
@@ -61223,6 +61226,24 @@ MonoBehaviour:
   range: 18
   spotAngle: 65
   intensity: 3
+--- !u!114 &689190373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 689190367}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d02c633238b2f264f95a0186ec7970a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ImportantItem
+  outlineColor: {r: 1, g: 0.82, b: 0.1, a: 1}
+  outlineWidth: 5
+  depthBias: 0.4
+  pulse: 1
+  visibleDistance: 0
+  important: 1
 --- !u!1 &689245013
 GameObject:
   m_ObjectHideFlags: 0
