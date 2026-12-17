@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 /// <summary>
-/// Fear meter + its bar (top-left, under stamina) + the game over screen.
+/// Fear meter + its bar (bottom-left, under stamina) + the game over screen.
 /// PlayerMovement adds this to the Player automatically; add it by hand if you want to tune the numbers.
 /// Once the player has used the phone flashlight for the first time, fear rises in the dark and falls
 /// while the light is on. Anything else can change it with AddFear (negative = calms down), or by
@@ -78,6 +78,8 @@ public class PlayerFear : MonoBehaviour
         }
 
         float w = Screen.width, h = Screen.height;
+        // Higher depth = drawn further back, so the red warning stays behind the hotbar and text.
+        GUI.depth = 10;
         if (GameOver)
         {
             GUI.depth = -100;
@@ -106,6 +108,6 @@ public class PlayerFear : MonoBehaviour
         }
 
         var fill = Color.Lerp(new Color(0.6f, 0.35f, 0.75f, 0.9f), new Color(0.85f, 0.1f, 0.1f, 0.95f), n);
-        PlayerStamina.DrawBar(new Rect(20, 48, 220, 20), n, fill, "FEAR", labelStyle);
+        PlayerStamina.DrawBar(PlayerStamina.BarRect(0), n, fill, "FEAR", labelStyle);
     }
 }
