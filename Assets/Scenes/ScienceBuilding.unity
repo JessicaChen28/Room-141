@@ -137033,23 +137033,6 @@ MonoBehaviour:
   pulse: 1
   visibleDistance: 0
   important: 1
---- !u!114 &1531615732
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1531615726}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 29ac2eab7cb09044cbd537e1cfcb6145, type: 3}
-  m_Name:
-  m_EditorClassIdentifier: Assembly-CSharp::PostitClick
-  prompt: Read lecture note
-  onInteract:
-    m_PersistentCalls:
-      m_Calls: []
-  noteImage: {fileID: 2800000, guid: 8916676d124b41942958090b357fb815, type: 3}
 --- !u!65 &1531615728
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -137143,6 +137126,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 79.791, y: -90, z: -90}
+--- !u!114 &1531615732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1531615726}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29ac2eab7cb09044cbd537e1cfcb6145, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PostitClick
+  prompt: Read lecture note
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  noteImage: {fileID: 2800000, guid: 8916676d124b41942958090b357fb815, type: 3}
 --- !u!1 &1531755895
 GameObject:
   m_ObjectHideFlags: 0
@@ -142542,15 +142542,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2415300205899862100, guid: d515447a17eed434594c63e185a4d427, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -56.599
+      value: -46.4
       objectReference: {fileID: 0}
     - target: {fileID: 2415300205899862100, guid: d515447a17eed434594c63e185a4d427, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.541
+      value: 1.302
       objectReference: {fileID: 0}
     - target: {fileID: 2415300205899862100, guid: d515447a17eed434594c63e185a4d427, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -86.868
+      value: -98.015
       objectReference: {fileID: 0}
     - target: {fileID: 2415300205899862100, guid: d515447a17eed434594c63e185a4d427, type: 3}
       propertyPath: m_LocalRotation.w
