@@ -38,6 +38,8 @@ public class CardScanner : Interactable
         granted = true;
         door.Unlock();
         door.SetOpen(true, player.transform.position);
+        var goal = FindFirstObjectByType<ChangeCurrentGoal>();
+        if (goal != null) goal.SetSolveComputerPuzzleGoal();
         player.Inventory.Remove(player.Inventory.GetItem(player.Inventory.Selected)); //added rnS
         player.ShowMessage("Access granted.");
         base.Interact(player);

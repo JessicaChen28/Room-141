@@ -43,7 +43,12 @@ public class TrapdoorSequence : MonoBehaviour
         int done = 0;
         foreach (bool s in solved) if (s) done++;
         if (player != null) player.ShowMessage("Puzzle complete (" + done + "/" + solved.Length + ")");
-        if (done == solved.Length) StartCoroutine(Unlock(player));
+        if (done == solved.Length)
+        {
+            var goal = FindFirstObjectByType<ChangeCurrentGoal>();
+            if (goal != null) goal.SetFindWhereSoundCameFromGoal();
+            StartCoroutine(Unlock(player));
+        }
     }
 
     IEnumerator Unlock(PlayerInteractor player)

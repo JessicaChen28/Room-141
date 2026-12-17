@@ -39,6 +39,9 @@ public class LockboxKeypad : Interactable
         if (popupOpen || taken || InputLock.IsLocked) return;
         if (unlocked) { GiveReward(player); return; }
 
+        var goal = FindFirstObjectByType<ChangeCurrentGoal>();
+        if (goal != null) goal.SetFindCodeGoal();
+
         entry = "";
         feedback = null;
         popupOpen = true;
@@ -99,6 +102,8 @@ public class LockboxKeypad : Interactable
         }
 
         unlocked = true;
+        var goal = FindFirstObjectByType<ChangeCurrentGoal>();
+        if (goal != null) goal.SetUseKeycardGoal();
         StartCoroutine(Close());
         StartCoroutine(OpenLid());
         var player = FindAnyObjectByType<PlayerInteractor>();
