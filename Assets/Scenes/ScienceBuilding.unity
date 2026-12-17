@@ -19332,7 +19332,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 150920912}
-  - {fileID: 652998334}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &230441151
@@ -58162,13 +58161,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 652998333}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.7071068, z: -0, w: -0.7071068}
-  m_LocalPosition: {x: -13.439026, y: 0.9452424, z: -11.874004}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: -0.7071068}
+  m_LocalPosition: {x: -74.15358, y: 2.0400023, z: -30.599998}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 230441150}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!114 &652998335
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -124972,6 +124971,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1441196585938381768, guid: f8e3a6ad67986ec45ae3cb6b176437b4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1566396149}
+    - targetCorrespondingSourceObject: {fileID: 1441196585938381768, guid: f8e3a6ad67986ec45ae3cb6b176437b4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1566396153}
     - targetCorrespondingSourceObject: {fileID: -6703807139909807725, guid: f8e3a6ad67986ec45ae3cb6b176437b4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 644407963}
@@ -140647,6 +140649,27 @@ MonoBehaviour:
   openRotation: {x: -100, y: 0, z: 0}
   openDuration: 0.8
   openSound: {fileID: 0}
+--- !u!65 &1566396153
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1566396148}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.27999997, y: 0.14, z: 0.27999997}
+  m_Center: {x: 0.0000076293945, y: 0.059996177, z: -0.14000762}
 --- !u!1 &1566805391
 GameObject:
   m_ObjectHideFlags: 0
@@ -194527,6 +194550,7 @@ SceneRoots:
   m_Roots:
   - {fileID: 1657731133}
   - {fileID: 1880661217221781554}
+  - {fileID: 652998334}
   - {fileID: 230441150}
   - {fileID: 537883724}
   - {fileID: 1397226351}
