@@ -39,6 +39,8 @@ public class FinalButton : Interactable
         if (used) return;
         if (cover != null && !cover.IsOpen) return;
         used = true;
+        var goal = FindFirstObjectByType<ChangeCurrentGoal>();
+        if (goal != null) goal.SetEscapeBuildingGoal();
         onInteract?.Invoke(player);
         StartCoroutine(Sequence(player));
     }
