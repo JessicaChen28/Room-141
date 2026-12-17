@@ -52055,6 +52055,25 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 577919440}
   m_Mesh: {fileID: -1379100027562638107, guid: 54b30e10a2f11c3418ddc68df8c1860e, type: 3}
+--- !u!114 &580227095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1397226397}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c66fbc49b14ee5d42b91226479909dfa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ExitDoor
+  prompt: Interact
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  countdown: {fileID: 2090355191}
+  endCutsceneScene: EndCutscene
+  requireTimerRunning: 1
 --- !u!1 &580361362
 GameObject:
   m_ObjectHideFlags: 0
@@ -77301,32 +77320,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 868843995}
   m_Mesh: {fileID: 5470453400621424887, guid: 7ab63061358801f488d75d9c35dc8b26, type: 3}
---- !u!114 &869433287
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1397226398}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a96e1f7964de5f344b6fe488bf880a1a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SwingDoor
-  prompt: Interact
-  onInteract:
-    m_PersistentCalls:
-      m_Calls: []
-  hingeLocal: {x: 0, y: 0, z: 0}
-  openAngle: 90
-  duration: 0.6
-  movementSound: {fileID: 8300000, guid: 864e12eb5316e954c86b9d7c916f8dcd, type: 3}
-  movementSoundVolume: 0.43
-  locked: 0
-  lockedMessage: Locked
-  keyName: 
-  partner: {fileID: 1190152072}
-  linked: []
 --- !u!65 &869433288
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -99357,6 +99350,59 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1163534615}
   m_Mesh: {fileID: -2887962198339720393, guid: 7ab63061358801f488d75d9c35dc8b26, type: 3}
+--- !u!1 &1164757474
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1164757476}
+  - component: {fileID: 1164757475}
+  m_Layer: 0
+  m_Name: GasDeath
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1164757475
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1164757474}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d016bd3a69ea664cbb65459d7d7225e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GasDeath
+  sceneToLoad: MainMenu
+  gasObjects: []
+  gasColor: {r: 0.55, g: 0.75, b: 0.2, a: 1}
+  gasBuildSeconds: 4
+  fallSeconds: 3
+  fallDepth: 1
+  fallRoll: 70
+  fallPitch: 25
+  deathMessage: YOU SUCCUMBED TO THE GAS
+--- !u!4 &1164757476
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1164757474}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1165644876
 GameObject:
   m_ObjectHideFlags: 0
@@ -102296,32 +102342,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1189558998}
   m_Mesh: {fileID: -6555218658395838498, guid: 7ab63061358801f488d75d9c35dc8b26, type: 3}
---- !u!114 &1190152072
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1397226397}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a96e1f7964de5f344b6fe488bf880a1a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SwingDoor
-  prompt: Interact
-  onInteract:
-    m_PersistentCalls:
-      m_Calls: []
-  hingeLocal: {x: 0, y: 0, z: 0}
-  openAngle: 90
-  duration: 0.6
-  movementSound: {fileID: 8300000, guid: 864e12eb5316e954c86b9d7c916f8dcd, type: 3}
-  movementSoundVolume: 0.43
-  locked: 0
-  lockedMessage: Locked
-  keyName: 
-  partner: {fileID: 869433287}
-  linked: []
 --- !u!65 &1190152073
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -124932,13 +124952,13 @@ PrefabInstance:
       addedObject: {fileID: 869433288}
     - targetCorrespondingSourceObject: {fileID: 4432520889516004817, guid: f8e3a6ad67986ec45ae3cb6b176437b4, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 869433287}
+      addedObject: {fileID: 2020380827}
     - targetCorrespondingSourceObject: {fileID: 5392742903514453117, guid: f8e3a6ad67986ec45ae3cb6b176437b4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1190152073}
     - targetCorrespondingSourceObject: {fileID: 5392742903514453117, guid: f8e3a6ad67986ec45ae3cb6b176437b4, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1190152072}
+      addedObject: {fileID: 580227095}
     - targetCorrespondingSourceObject: {fileID: -4954681244169708111, guid: f8e3a6ad67986ec45ae3cb6b176437b4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 946645004}
@@ -124999,9 +125019,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6577998079180860771, guid: f8e3a6ad67986ec45ae3cb6b176437b4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1454801111}
-    - targetCorrespondingSourceObject: {fileID: 6577998079180860771, guid: f8e3a6ad67986ec45ae3cb6b176437b4, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1454801110}
     - targetCorrespondingSourceObject: {fileID: 1441196585938381768, guid: f8e3a6ad67986ec45ae3cb6b176437b4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1566396149}
@@ -130289,33 +130306,19 @@ MonoBehaviour:
   prompt: Interact
   onInteract:
     m_PersistentCalls:
-      m_Calls: []
-  grille: {fileID: 1454801107}
-  liftHeight: 4
-  liftDuration: 3
-  openSound: {fileID: 0}
-  cutsceneCamera: {fileID: 652998336}
-  playerCamera: {fileID: 150920915}
-  disableDuringSequence: []
-  delayBefore: 0.5
-  holdAfter: 1.5
-  cover: {fileID: 1566396149}
---- !u!114 &1454801110
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1454801108}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d3ac095d0e367e84a9ee46017afc6789, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FinalButton
-  prompt: Interact
-  onInteract:
-    m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   grille: {fileID: 1454801107}
   liftHeight: 4
   liftDuration: 3
@@ -130323,10 +130326,11 @@ MonoBehaviour:
   cutsceneCamera: {fileID: 652998336}
   playerCamera: {fileID: 150920915}
   disableDuringSequence:
-  - {fileID: 388488513}
+  - {fileID: 0}
   delayBefore: 0.5
   holdAfter: 1.5
-  cover: {fileID: 0}
+  emergency: {fileID: 0}
+  cover: {fileID: 1566396149}
 --- !u!65 &1454801111
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -177705,6 +177709,25 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2019999670}
   m_Mesh: {fileID: -5597002278806442958, guid: 54b30e10a2f11c3418ddc68df8c1860e, type: 3}
+--- !u!114 &2020380827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1397226398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c66fbc49b14ee5d42b91226479909dfa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ExitDoor
+  prompt: Interact
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  countdown: {fileID: 2090355191}
+  endCutsceneScene: EndCutscene
+  requireTimerRunning: 1
 --- !u!64 &2022465341
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -183463,6 +183486,75 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2089005523}
   m_Mesh: {fileID: 5432101173490121955, guid: 898aea206a1830c41bd91fa0978f4c35, type: 3}
+--- !u!1 &2090355190
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2090355192}
+  - component: {fileID: 2090355191}
+  m_Layer: 0
+  m_Name: EmergencyCountdown
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2090355191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2090355190}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42d5261fc3515434a846d92477bceaa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EmergencyCountdown
+  message: 'EMERGENCY EXIT INITIATED.
+
+    GAS WILL FILL THE HALLS IN SIXTY SECONDS
+
+    TO ELIMINATE THREATS.'
+  countdownSeconds: 60
+  bannerSeconds: 6
+  alarmClip: {fileID: 0}
+  voiceClip: {fileID: 0}
+  alarmVolume: 0.5
+  onExpired:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1164757475}
+        m_TargetAssemblyTypeName: GasDeath, Assembly-CSharp
+        m_MethodName: Trigger
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!4 &2090355192
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2090355190}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2090378938
 GameObject:
   m_ObjectHideFlags: 0
@@ -194630,3 +194722,5 @@ SceneRoots:
   - {fileID: 1531615731}
   - {fileID: 2837305219240011465}
   - {fileID: 8649204316124113966}
+  - {fileID: 2090355192}
+  - {fileID: 1164757476}

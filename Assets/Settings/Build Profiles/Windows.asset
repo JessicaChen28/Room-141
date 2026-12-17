@@ -34,9 +34,6 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/Scenes/ScienceBuilding.unity
     m_guid: a83726fcd0198624fb7286c07b452f3c
-  - m_enabled: 1
-    m_path: Assets/Scenes/EndCutscene.unity
-    m_guid: f142f862b00523d48af40a24434ae35f
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:
