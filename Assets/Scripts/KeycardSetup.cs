@@ -20,6 +20,14 @@ public static class KeycardSetup
         SceneManager.sceneLoaded += OnSceneLoaded;
     }
 
+    // sceneLoaded doesn't fire for the scene that's already open when Play is pressed with
+    // "Reload Scene" turned off in the Enter Play Mode settings, so check for that too.
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+    static void OnPlay()
+    {
+        if (SceneManager.GetActiveScene().name == SceneName) Build();
+    }
+
     static void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         if (scene.name == SceneName) Build();
