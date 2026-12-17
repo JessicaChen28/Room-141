@@ -99379,7 +99379,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1d016bd3a69ea664cbb65459d7d7225e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GasDeath
-  sceneToLoad: MainMenu
+  sceneToLoad: ScienceBuilding
   gasObjects: []
   gasColor: {r: 0.55, g: 0.75, b: 0.2, a: 1}
   gasBuildSeconds: 4
