@@ -133904,16 +133904,24 @@ MonoBehaviour:
   rocks:
   - label: 
     weight: 100
-    image: {fileID: 0}
+    image: {fileID: 2800000, guid: d38955403f58f9f45838bd838738c544, type: 3}
     color: {r: 0.5450981, g: 0, b: 0, a: 1}
   - label: 
     weight: 50
-    image: {fileID: 0}
+    image: {fileID: 2800000, guid: abe7d9f95dfd6c84b97f462a3e82adf9, type: 3}
     color: {r: 0.1803922, g: 0.5450981, b: 0.3411765, a: 1}
   - label: 
     weight: 200
-    image: {fileID: 0}
+    image: {fileID: 2800000, guid: 6010df2baa8db524dbf31667d65ef00b, type: 3}
     color: {r: 0.5176471, g: 0.4392157, b: 1, a: 1}
+  - label: 
+    weight: 200
+    image: {fileID: 2800000, guid: 95a2c15e32fb3864e8eee334774898b5, type: 3}
+    color: {r: 0.3139266, g: 0.8037735, b: 0.7751175, a: 1}
+  - label: 
+    weight: 200
+    image: {fileID: 2800000, guid: cd60787983ef2ba48919418a0a539975, type: 3}
+    color: {r: 0.13962269, g: 0.13962269, b: 0.13962269, a: 1}
   targetMass: 150
   code: 6769
   showWeights: 0
