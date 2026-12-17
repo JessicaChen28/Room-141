@@ -63,4 +63,13 @@ public class ChangeCurrentGoal : MonoBehaviour
         if (goalText != null)
             goalText.text = "Current goal: find where the sound came from";
     }
+
+    public void SetSolveComputerPuzzleGoal()
+    {
+        if (goalText == null)
+            goalText = GetComponent<TMP_Text>();
+
+        if (goalText != null)
+            goalText.text = "Current goal: Solve the computer puzzle";
+    }
 }
