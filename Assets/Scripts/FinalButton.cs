@@ -18,6 +18,8 @@ public class FinalButton : Interactable
 
     bool used;
 
+    [SerializeField] EmergencyCountdown emergency;
+
     [SerializeField] FinalButtonCover cover; // leave empty if there's no cover
 
     void Start()
@@ -74,5 +76,7 @@ public class FinalButton : Interactable
         if (playerCamera != null) playerCamera.gameObject.SetActive(true);
         if (player != null) player.enabled = true;
         foreach (var s in disableDuringSequence) if (s != null) s.enabled = true;
+
+        if (emergency != null) emergency.Begin(); //begin chase and emergency countdown
     }
 }
