@@ -16,7 +16,7 @@ public class Inventory : MonoBehaviour
 
     HoldableItem[] slots;
     int selected;
-    GUIStyle slotStyle;
+    GUIStyle slotStyle, slotTextStyle;
 
     public int Capacity => capacity;
     public int Selected => selected;
@@ -135,6 +135,15 @@ public class Inventory : MonoBehaviour
                 wordWrap = true,
                 normal = { textColor = Color.white }
             };
+            // Text only: the box style would paint its dark background over the yellow highlight.
+            slotTextStyle = new GUIStyle(GUI.skin.label)
+            {
+                alignment = TextAnchor.MiddleCenter,
+                fontSize = 13,
+                wordWrap = true,
+                normal = { textColor = Color.white },
+                hover = { textColor = Color.white }
+            };
         }
 
         const float size = 80f, gap = 8f;
@@ -146,10 +155,12 @@ public class Inventory : MonoBehaviour
         {
             var rect = new Rect(x + i * (size + gap), y, size, size);
             GUI.color = i == selected ? new Color(1f, 0.9f, 0.3f, 0.95f) : new Color(0f, 0f, 0f, 0.65f);
-            GUI.Box(rect, GUIContent.none, slotStyle);
+            // The box texture is nearly black, so tinting it yellow doesn't show. Fill the selected slot instead.
+            if (i == selected) GUI.DrawTexture(rect, Texture2D.whiteTexture);
+            else GUI.Box(rect, GUIContent.none, slotStyle);
             GUI.color = i == selected ? Color.black : Color.white;
             string label = (i + 1) + (slots[i] != null ? "\n" + slots[i].DisplayName : "");
-            GUI.Label(rect, label, slotStyle);
+            GUI.Label(rect, label, slotTextStyle);
 
             // Gold frame around important items
             if (slots[i] != null && slots[i].TryGetComponent(out ImportantItem important) && important.IsImportant)

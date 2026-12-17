@@ -1,7 +1,7 @@
 using UnityEngine;
 
 /// <summary>
-/// Sprint stamina + its bar (top-left). PlayerMovement adds this to the Player automatically;
+/// Sprint stamina + its bar (bottom-left). PlayerMovement adds this to the Player automatically;
 /// add it by hand if you want to tune the numbers in the Inspector.
 /// Running drains it, and it refills after a short pause. Emptying it completely leaves the player
 /// exhausted: no sprinting until it has refilled past "Recover At".
@@ -54,7 +54,15 @@ public class PlayerStamina : MonoBehaviour
             { alignment = TextAnchor.MiddleLeft, fontSize = 12, fontStyle = FontStyle.Bold, normal = { textColor = Color.white } };
 
         var fill = Exhausted ? new Color(0.55f, 0.55f, 0.55f, 0.9f) : new Color(0.35f, 0.75f, 0.4f, 0.9f);
-        DrawBar(new Rect(20, 20, 220, 20), Normalized, fill, Exhausted ? "STAMINA (exhausted)" : "STAMINA", style);
+        DrawBar(BarRect(1), Normalized, fill, Exhausted ? "STAMINA (exhausted)" : "STAMINA", style);
+    }
+
+    /// <summary>Bottom-left position for a bar. Row 0 is the lowest.</summary>
+    public static Rect BarRect(int row)
+    {
+        // The inventory hotbar is centred; on a narrow screen it reaches the corner, so sit above it.
+        float bottom = Screen.width < 1040 ? 150f : 20f;
+        return new Rect(20, Screen.height - bottom - 20 - row * 28, 220, 20);
     }
 
     /// <summary>Shared with PlayerFear so both bars look the same.</summary>
