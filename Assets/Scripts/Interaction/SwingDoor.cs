@@ -12,6 +12,8 @@ public class SwingDoor : Interactable
     [SerializeField] Vector3 hingeLocal = Vector3.zero;
     [SerializeField] float openAngle = 90f;
     [SerializeField] float duration = 0.6f;
+    [SerializeField] AudioClip movementSound;
+    [SerializeField, Range(0f, 1f)] float movementSoundVolume = 1f;
     [SerializeField] bool locked = false;
     [SerializeField] string lockedMessage = "Locked";
     [Tooltip("Optional. If set, a locked door unlocks when the player has an item with this name in their inventory.")]
@@ -89,6 +91,9 @@ public class SwingDoor : Interactable
     public void SetOpen(bool value, Vector3 playerPosition)
     {
         if (moving || value == open) return;
+        if (movementSound != null)
+            AudioSource.PlayClipAtPoint(movementSound, transform.position, movementSoundVolume);
+
         float target = 0f;
         if (value)
         {
