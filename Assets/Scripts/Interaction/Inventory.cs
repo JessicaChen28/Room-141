@@ -154,11 +154,10 @@ public class Inventory : MonoBehaviour
         for (int i = 0; i < slots.Length; i++)
         {
             var rect = new Rect(x + i * (size + gap), y, size, size);
-            GUI.color = i == selected ? new Color(1f, 0.9f, 0.3f, 0.95f) : new Color(0f, 0f, 0f, 0.65f);
-            // The box texture is nearly black, so tinting it yellow doesn't show. Fill the selected slot instead.
-            if (i == selected) GUI.DrawTexture(rect, Texture2D.whiteTexture);
-            else GUI.Box(rect, GUIContent.none, slotStyle);
-            GUI.color = i == selected ? Color.black : Color.white;
+            // Every slot looks the same, selected or not. Only important items get a yellow border (below).
+            GUI.color = new Color(0f, 0f, 0f, 0.65f);
+            GUI.Box(rect, GUIContent.none, slotStyle);
+            GUI.color = Color.white;
             string label = (i + 1) + (slots[i] != null ? "\n" + slots[i].DisplayName : "");
             GUI.Label(rect, label, slotTextStyle);
 
