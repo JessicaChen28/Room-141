@@ -15,20 +15,18 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float gravity = -20f;
 
     float verticalVelocity;
+    PlayerStamina stamina;
+    bool sprinting;
 
-    public float PlayerSpeed
-    {
-        get
-        {
-            var kb = Keyboard.current;
-            return kb != null && kb.leftShiftKey.isPressed ? fastSpeed : playerSpeed;
-        }
-    }
+    public float PlayerSpeed => sprinting ? fastSpeed : playerSpeed;
 
     void Awake()
     {
         if (characterController == null)
             characterController = GetComponent<CharacterController>();
+
+        if (!TryGetComponent(out stamina)) stamina = gameObject.AddComponent<PlayerStamina>();
+        if (!TryGetComponent(out PlayerFear _)) gameObject.AddComponent<PlayerFear>();
     }
 
     void Update()
@@ -46,6 +44,10 @@ public class PlayerMovement : MonoBehaviour
             jumpPressed = kb.spaceKey.wasPressedThisFrame;
         }
         input = Vector2.ClampMagnitude(input, 1f);
+
+        // Only counts as sprinting while actually moving, so holding Shift standing still is free.
+        sprinting = kb != null && kb.leftShiftKey.isPressed && input != Vector2.zero && stamina.CanSprint;
+        stamina.Tick(sprinting, Time.deltaTime);
 
         // Move on the ground plane, relative to where the player body faces (not the camera pitch).
         Vector3 move = (transform.right * input.x + transform.forward * input.y) * PlayerSpeed;
