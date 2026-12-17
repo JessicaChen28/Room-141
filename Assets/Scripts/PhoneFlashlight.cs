@@ -36,6 +36,9 @@ public class PhoneFlashlight : MonoBehaviour
 
     bool IsHeld => GetComponentInParent<Inventory>() != null;
 
+    /// <summary>True while the phone is in the player's hand with the light on (read by PlayerFear).</summary>
+    public bool IsLit => isActiveAndEnabled && IsHeld && on;
+
     void Update()
     {
         if (!IsHeld || Cursor.lockState != CursorLockMode.Locked) return;
