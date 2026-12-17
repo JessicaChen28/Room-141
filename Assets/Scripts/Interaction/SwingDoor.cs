@@ -29,6 +29,17 @@ public class SwingDoor : Interactable
         linked = doors;
     }
 
+    public void Lock(string message)
+    {
+        locked = true;
+        lockedMessage = message;
+    }
+
+    public void Unlock()
+    {
+        locked = false;
+    }
+
     public void Setup(Vector3 worldHinge, bool isLocked, SwingDoor other)
     {
         hingeLocal = transform.InverseTransformPoint(worldHinge);
