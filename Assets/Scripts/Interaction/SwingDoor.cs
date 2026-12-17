@@ -60,6 +60,7 @@ public class SwingDoor : Interactable
                 player.ShowMessage(lockedMessage);
                 return;
             }
+            ConsumeKey(player); 
             locked = false;
             if (partner != null) partner.locked = false;
             player.ShowMessage("Unlocked with the " + keyName.ToLower() + ".");
@@ -81,6 +82,22 @@ public class SwingDoor : Interactable
             if (held != null && held.DisplayName == keyName) return true;
         }
         return false;
+    }
+
+    void ConsumeKey(PlayerInteractor player)
+    {
+        var inventory = player.Inventory;
+        if (inventory == null) return;
+        for (int i = 0; i < inventory.Capacity; i++)
+        {
+            var held = inventory.GetItem(i);
+            if (held != null && held.DisplayName == keyName)
+            {
+                inventory.Remove(held);
+                Destroy(held.gameObject);
+                return;
+            }
+        }
     }
 
     public void Toggle(PlayerInteractor player)

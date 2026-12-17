@@ -38,6 +38,7 @@ public class CardScanner : Interactable
         granted = true;
         door.Unlock();
         door.SetOpen(true, player.transform.position);
+        player.Inventory.Remove(player.Inventory.GetItem(player.Inventory.Selected)); //added rnS
         player.ShowMessage("Access granted.");
         base.Interact(player);
     }

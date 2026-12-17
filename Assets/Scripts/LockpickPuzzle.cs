@@ -14,6 +14,9 @@ public class LockpickPuzzle : MonoBehaviour
     [SerializeField, Range(0.5f, 1f)] float zoneShrink = 0.8f;   // multiplier per pin set
 
     [Tooltip("Use these to freeze/unfreeze your player movement + mouse look.")]
+
+    [SerializeField] PlayerInteractor player;
+
     public UnityEvent onOpened;
     public UnityEvent onClosed;
 
@@ -76,7 +79,10 @@ public class LockpickPuzzle : MonoBehaviour
             pinsDone++;
             feedback = "Pin set!";
             feedbackUntil = Time.time + 0.6f;
-            if (pinsDone >= pinsRequired) { Close(true); return; }
+            if (pinsDone >= pinsRequired) { 
+                ConsumeLockpick();
+                Close(true); 
+                return; }
             currentWidth *= zoneShrink;
             NewZone();
         }
@@ -132,6 +138,33 @@ public class LockpickPuzzle : MonoBehaviour
     }
 
     // safety net if puzzle is destroyed or disabled while open
+
+    void ConsumeLockpick()
+    {
+        var inv = player != null ? player.Inventory : null;
+        if (inv == null)
+        {
+            var found = FindFirstObjectByType<PlayerInteractor>();
+            inv = found != null ? found.Inventory : null;
+        }
+        if (inv == null) { Debug.LogWarning("ConsumeLockpick: no player inventory found."); return; }
+
+        for (int i = 0; i < inv.Capacity; i++)
+        {
+            var item = inv.GetItem(i);
+            if (item == null) continue;
+            Debug.Log("Inventory slot " + i + ": " + item.name);
+
+            if (item.name.ToLower().Contains("paper clip"))
+            {
+                inv.Remove(item);
+                Destroy(item.gameObject);
+                Debug.Log("Paper clip removed.");
+                return;
+            }
+        }
+        Debug.LogWarning("ConsumeLockpick: no item named 'Paper Clip' in the inventory.");
+    }
     void OnDisable()                            
     {                                           
         if (IsActive) { IsActive = false; InputLock.Pop(); }
