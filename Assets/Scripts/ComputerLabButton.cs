@@ -21,8 +21,8 @@ public class ComputerLabButton : MonoBehaviour
     }
 
     static bool Available =>
-        SceneManager.GetActiveScene().name == "ScienceBuilding" && !CutscenePlayer.IsPlaying && !InputLock.IsLocked;
-
+        SceneManager.GetActiveScene().name == "ScienceBuilding" && !InputLock.IsLocked;
+//edited
     void Update()
     {
         var kb = Keyboard.current;

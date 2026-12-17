@@ -36,6 +36,9 @@ public class PhoneFlashlight : MonoBehaviour
 
     bool IsHeld => GetComponentInParent<Inventory>() != null;
 
+    /// <summary>True while the phone is in the player's hand with the light on (read by PlayerFear).</summary>
+    public bool IsLit => isActiveAndEnabled && IsHeld && on;
+
     void Update()
     {
         if (!IsHeld || Cursor.lockState != CursorLockMode.Locked) return;
@@ -49,7 +52,7 @@ public class PhoneFlashlight : MonoBehaviour
 
     void OnGUI()
     {
-        if (!IsHeld || CutscenePlayer.IsPlaying) return;
+        if (!IsHeld) return; //edited
         if (hint == null) hint = new GUIStyle(GUI.skin.label) { fontSize = 14, alignment = TextAnchor.MiddleRight };
         GUI.color = Color.white;
         GUI.Label(new Rect(0, Screen.height - 150f, Screen.width - 20f, 24f), "[F] Flashlight " + (on ? "off" : "on"), hint);

@@ -69,6 +69,17 @@ public class Inventory : MonoBehaviour
         Refresh();
     }
 
+    public void Remove(HoldableItem item) //added to consume USBs once they are used
+    {
+        for (int i = 0; i < slots.Length; i++)
+        {
+            if (slots[i] != item) continue;
+            slots[i] = null;
+            Refresh();
+            return;
+        }
+    }
+
     void Update()
     {
         if (Cursor.lockState != CursorLockMode.Locked) return;

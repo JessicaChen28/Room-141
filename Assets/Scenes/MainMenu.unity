@@ -198,59 +198,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &436935190
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 436935192}
-  - component: {fileID: 436935191}
-  m_Layer: 0
-  m_Name: CutsceneManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &436935191
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 436935190}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d30fc363a0a48d148882ba6a3618d942, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CutscenePlayer
-  clip: {fileID: 32900000, guid: 9a7c499d41d0ca84dbdb137f08e52e8a, type: 3}
-  allowSkip: 1
-  loadSceneWhenDone: ScienceBuilding
-  onStarted:
-    m_PersistentCalls:
-      m_Calls: []
-  onFinished:
-    m_PersistentCalls:
-      m_Calls: []
---- !u!4 &436935192
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 436935190}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -91.87627, y: 0.94767, z: -45.66726}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &564172805
 GameObject:
   m_ObjectHideFlags: 0
@@ -432,8 +379,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 373fac44da4f19546a136e5ae6233499, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  title: Escape the Science Building
-  openingCutscene: {fileID: 436935191}
+  title: Room 141
   backgroundImage: {fileID: 2800000, guid: b4f42f0c615ce9349af84d41c78df518, type: 3}
 --- !u!1 &2089890183
 GameObject:
@@ -568,6 +514,5 @@ SceneRoots:
   m_Roots:
   - {fileID: 564172808}
   - {fileID: 2089890185}
-  - {fileID: 436935192}
   - {fileID: 2060171655}
   - {fileID: 49782690}
