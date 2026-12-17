@@ -96,7 +96,7 @@ public class PlayerFear : MonoBehaviour
         if (lit) hasUsedLight = true;
 
         if (safe) { AddFear(-safeCalmPerSecond * Time.deltaTime); return; }
-        if (!hasUsedLight) return;
+        // if (!hasUsedLight) return;
         if (lit) { AddFear(-lightCalmPerSecond * Time.deltaTime); return; }
 
         if (Time.time >= nextLightCheck)
