@@ -28,6 +28,8 @@ public class ComputerPuzzle : Interactable
     {
         if (!PlayerHasUsb(player))
         {
+            ChangeCurrentGoal changeGoal = FindObjectOfType<ChangeCurrentGoal>();
+            if (changeGoal != null) changeGoal.SetCollectUsbsGoal();
             if (player != null) player.ShowMessage("This computer needs the " + UsbName + ".");
             return;
         }

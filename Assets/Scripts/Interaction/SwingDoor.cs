@@ -15,6 +15,7 @@ public class SwingDoor : Interactable
     [SerializeField] AudioClip movementSound;
     [SerializeField, Range(0f, 1f)] float movementSoundVolume = 1f;
     [SerializeField] bool locked = false;
+
     [SerializeField] string lockedMessage = "Locked";
     [Tooltip("Optional. If set, a locked door unlocks when the player has an item with this name in their inventory.")]
     [SerializeField] string keyName = "";
@@ -47,6 +48,16 @@ public class SwingDoor : Interactable
         hingeLocal = transform.InverseTransformPoint(worldHinge);
         locked = isLocked;
         partner = other;
+    }
+
+    void UpdateKeyGoal()
+    {
+        const string goalDoor = "Door_BHall_R";
+        if (name != goalDoor && (partner == null || partner.name != goalDoor)) return;
+
+        var goal = FindObjectOfType<ChangeCurrentGoal>();
+        if (goal != null)
+            goal.SetFindKeyGoal();
     }
 
     public override string GetPrompt(PlayerInteractor player) => open ? "Close door" : "Open door";
